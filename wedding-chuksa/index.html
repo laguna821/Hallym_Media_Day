@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="ko" data-side="h">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>구요한 · 형혜지 결혼 축사 | 안창현</title>
+<meta name="description" content="앞면은 사람의 말로, 뒷면은 AI의 말로 쓴 결혼 축사. 2026년 11월 28일, 조연당.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f7f3ea">
+<meta property="og:title" content="구요한 · 형혜지 결혼 축사">
+<meta property="og:description" content="앞면은 사람의 말로, 뒷면은 AI의 말로 쓴 축사입니다. 눌러서 뒤집어 보세요.">
+<script>if (location.hash === '#ai') document.documentElement.dataset.side = 'a';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Gowun+Batang:wght@400;700&family=JetBrains+Mono:wght@500;700;800&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* 앞면: 두 분 청첩장의 종이·먹·구슬 색 / 뒷면: 구요한 CMDS Dark 옵시디언 스킨 */
+:root {
+  --paper: #f7f3ea; --paper-2: #efe8da; --sheet: #fffdf7; --ink: #23211d; --soft: #6a6257; --rule: #ddd3c0;
+  --red: #e5432a; --yellow: #f3c623; --blue: #1d4fb0; --green: #3c8c4a; --pink: #e56fae; --sky: #3fa9e0; --orange: #ec7a2c;
+  --k0: #000; --k1: #0a0a0a; --k2: #141414; --k3: #1f1f1f; --kline: #333; --ktext: #d4d4d4; --kmute: #8c8c8c;
+  --lime: #b6ff00; --clay: #f0906a; --mint: #57dcb4;
+  --serif: 'Gowun Batang', 'Nanum Myeongjo', AppleMyungjo, 'Noto Serif KR', serif;
+  --caslon: 'Libre Caslon Text', 'Gowun Batang', Georgia, serif;
+  --hand: 'Gaegu', 'Gowun Batang', cursive;
+  --sans: 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  --mono: 'JetBrains Mono', 'D2Coding', 'Pretendard Variable', ui-monospace, monospace;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: auto; }
+html[data-side="h"] { background: var(--paper); color-scheme: light; scrollbar-color: #cbbfa8 var(--paper); }
+html[data-side="a"] { background: var(--k0); color-scheme: dark; scrollbar-color: var(--kline) var(--k0); }
+html[data-side="h"] [data-face="a"], html[data-side="a"] [data-face="h"] { display: none; }
+body { margin: 0; min-height: 100svh; word-break: keep-all; overflow-wrap: anywhere; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; transition: opacity .2s ease; }
+html.fade body { opacity: 0; }
+body::after { content: ""; position: fixed; inset: auto 0 0 0; z-index: 5; height: 112px; pointer-events: none; background: linear-gradient(to top, var(--floor) 22%, transparent); }
+html[data-side="h"] { --floor: var(--paper); }
+html[data-side="a"] { --floor: var(--k0); }
+button { font: inherit; color: inherit; -webkit-tap-highlight-color: transparent; }
+p, h1, h2, h3, blockquote { margin: 0; }
+[data-flip] { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+
+/* ───────── 공통 뼈대 ───────── */
+.hero { position: relative; min-height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; padding: 72px 24px 128px; overflow: hidden; }
+.hero__in { position: relative; width: min(100%, 1000px); margin-inline: auto; }
+.names { font-size: clamp(4rem, 21vw, 7rem); line-height: 1.08; }
+.names .nm { display: block; }
+.mid { display: flex; align-items: center; gap: 14px; margin: .14em 0 .1em; font-size: 1rem; letter-spacing: 0; line-height: 1.3; }
+.field { position: absolute; top: 0; right: 0; width: min(88vw, 540px); height: min(44svh, 420px); pointer-events: none; }
+.field > i, .field > b { position: absolute; left: var(--x); top: var(--y); translate: -50% -50%; }
+.field > i { --s: var(--m); }
+.stack > h2 { width: min(100% - 24px, 660px); margin: 0 auto; }
+.col { width: min(100% - 48px, 660px); margin-inline: auto; }
+.stack { display: grid; gap: 28px; width: min(100% - 24px, 760px); margin-inline: auto; }
+.prose p { margin-bottom: 1.15em; text-wrap: pretty; }
+.prose p:last-child { margin-bottom: 0; }
+.say { display: block; }
+main { padding-bottom: 132px; }
+
+/* ───────── 앞면 ───────── */
+.h { --c: var(--red); font-family: var(--serif); color: var(--ink); font-size: 1.0625rem; line-height: 1.9; letter-spacing: -.01em; }
+.h ::selection { background: color-mix(in srgb, var(--yellow) 60%, transparent); }
+.h :focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+
+.orb { --s: 46px; display: block; flex: none; width: var(--s); height: var(--s); padding: 0; border: 0; border-radius: 50%; cursor: pointer;
+  background:
+    radial-gradient(circle at 31% 26%, rgba(255,255,255,.96) 0 5%, rgba(255,255,255,.38) 10%, transparent 25%),
+    radial-gradient(circle at 70% 78%, rgba(255,255,255,.3) 0, transparent 36%),
+    radial-gradient(circle at 46% 42%, color-mix(in oklab, var(--c) 76%, white) 0, var(--c) 48%, color-mix(in oklab, var(--c) 60%, black) 100%);
+  box-shadow: 0 calc(var(--s) * .2) calc(var(--s) * .26) calc(var(--s) * -.14) color-mix(in oklab, var(--c) 45%, #3a2a12), inset 0 calc(var(--s) * -.06) calc(var(--s) * .12) rgba(0,0,0,.2);
+  transition: transform .5s cubic-bezier(.2, .9, .2, 1);
+}
+button.orb:hover { transform: translateY(-3px) scale(1.06); }
+button.orb:active { transform: scale(.92); transition-duration: .08s; }
+.h .names { font-weight: 700; letter-spacing: -.03em; }
+.h .mid .orb { --s: 64px; }
+.hint { display: inline-flex; align-items: center; gap: 6px; font-family: var(--hand); font-size: 1.4rem; line-height: 1.1; color: var(--soft); rotate: -3deg; }
+.hint svg { width: 34px; height: 22px; flex: none; }
+.h .lede { margin-top: 30px; font-size: 1.3rem; font-weight: 700; line-height: 1.5; }
+.h .meta { margin-top: 8px; color: var(--soft); font-size: .95rem; line-height: 1.75; }
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.turned) .h .mid .orb { animation: nudge 2.6s cubic-bezier(.3, 0, .2, 1) 1.1s 3; }
+  @keyframes nudge { 0%, 62%, 100% { transform: none; } 70% { transform: translateY(-9px) rotate(-14deg); } 80% { transform: translateY(0) rotate(4deg); } 88% { transform: translateY(-3px); } }
+}
+
+.letter { padding-block: 16px 68px; }
+.hello { margin-bottom: 1.3em; font-size: 1.32rem; font-weight: 700; line-height: 1.65; }
+.h .n { font-family: var(--caslon); font-weight: 700; background: linear-gradient(transparent 64%, color-mix(in srgb, var(--yellow) 62%, transparent) 64%); }
+.h code { font: inherit; font-size: .95em; padding: .08em .42em; border-radius: 4px; background: var(--paper-2); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.h .room code { background: color-mix(in srgb, var(--c) 9%, var(--paper-2)); }
+.h cite, .h .work { font-family: var(--caslon); font-size: .93em; }
+.h cite { font-style: normal; color: var(--soft); }
+.h .work { font-style: italic; }
+
+.room { position: relative; padding: 34px 24px 32px; border-radius: 16px; background: var(--sheet); box-shadow: 0 26px 50px -34px rgba(74, 54, 22, .55), 0 3px 10px -6px rgba(74, 54, 22, .22); }
+.room > .orb { position: absolute; top: 28px; right: 20px; }
+.room h2 { margin-bottom: 24px; padding-right: 60px; font-size: 1.34rem; line-height: 1.55; font-weight: 700; text-wrap: balance; }
+.room .ord { display: block; margin-bottom: .22em; font-size: 2.6rem; line-height: 1.2; letter-spacing: -.03em; color: var(--c); }
+.room strong { font-weight: 700; background: linear-gradient(transparent 62%, color-mix(in srgb, var(--c) 24%, transparent) 62%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.h .say { display: inline; font-size: 1.3em; line-height: 1.6; }
+.h .say::after, .h .say.brk::before { content: "\A"; white-space: pre; }
+.h blockquote { margin: 1.5em 0; padding: 1.25em 0; border-block: 1px solid var(--rule); font-size: 1.08em; font-weight: 700; line-height: 2.05; text-wrap: pretty; }
+
+.close { padding-block: 64px 0; }
+.sign { margin-top: 44px; font-size: .98rem; line-height: 1.8; color: var(--soft); }
+.sign b { display: block; font-size: 1.24rem; color: var(--ink); }
+.turn { display: flex; align-items: center; gap: 14px; margin-top: 56px; padding-top: 30px; border-top: 1px solid var(--rule); }
+.turn .hint { rotate: -2deg; text-align: left; }
+
+/* ───────── 뒷면 ───────── */
+.a { font-family: var(--sans); color: var(--ktext); font-size: 1rem; line-height: 1.85; letter-spacing: -.005em; }
+.a ::selection { background: var(--lime); color: #000; }
+.a :focus-visible { outline: 2px solid var(--lime); outline-offset: 4px; }
+
+.crumb { position: absolute; top: 20px; left: 24px; right: 24px; display: flex; gap: .5em; color: var(--kmute); font-size: .8rem; line-height: 1.5; }
+.crumb span:last-child { color: var(--ktext); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.field svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.field line { stroke: var(--kline); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.field > b { width: var(--s); height: var(--s); border-radius: 50%; background: var(--kmute); }
+.field > b.on { background: var(--lime); }
+
+.m { font-family: var(--mono); font-weight: 700; font-size: .93em; letter-spacing: -.03em; white-space: nowrap; }
+.m.k { color: var(--clay); }
+.m.g { color: var(--mint); }
+.a .names { font-family: var(--mono); font-weight: 800; font-size: clamp(3rem, 15.4vw, 7rem); letter-spacing: -.04em; line-height: 1.12; }
+.a .names .m { font-size: 1em; font-weight: 800; letter-spacing: inherit; }
+.cur { --s: 46px; position: relative; display: block; flex: none; width: var(--s); height: var(--s); padding: 0; border: 1px solid var(--kline); border-radius: 10px; background: var(--k2); cursor: pointer; transition: border-color .2s, transform .4s cubic-bezier(.2, .9, .2, 1); }
+.cur::after { content: ""; position: absolute; left: 50%; top: 50%; width: calc(var(--s) * .26); height: calc(var(--s) * .46); translate: -50% -50%; background: var(--lime); }
+.cur:hover { border-color: var(--lime); }
+.cur:active { transform: scale(.92); }
+@media (prefers-reduced-motion: no-preference) { .cur::after { animation: blink 1.15s steps(1) infinite; } @keyframes blink { 50% { opacity: .2; } } }
+.a .mid .cur { --s: 64px; }
+.a .mid span { color: var(--kmute); font-size: .9rem; }
+.a .lede { margin-top: 30px; color: #fff; font-size: 1.25rem; font-weight: 700; line-height: 1.5; }
+.a .meta { margin-top: 8px; color: var(--kmute); font-size: .92rem; line-height: 1.75; font-variant-numeric: tabular-nums; }
+
+.a h2 { margin-bottom: 26px; padding-bottom: 12px; border-bottom: 1px solid var(--kline); color: var(--lime); font-size: 1.4rem; font-weight: 700; line-height: 1.4; letter-spacing: -.02em; }
+.a .letter { padding-block: 24px 64px; }
+.a .hello { color: #fff; font-size: 1.2rem; }
+.a .n { color: #fff; font-weight: 700; font-variant-numeric: tabular-nums; }
+.a code { font-family: var(--mono); font-size: .86em; letter-spacing: -.02em; color: var(--lime); background: var(--k3); padding: .16em .45em; border-radius: 4px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.a code.blk { display: block; margin-bottom: .7em; padding: 13px 15px; border-radius: 8px; line-height: 1.75; }
+.a cite { font-style: normal; color: var(--kmute); }
+.a .work { font-style: italic; }
+.a strong { color: var(--lime); font-weight: 700; }
+
+.cell { position: relative; padding: 30px 22px 28px; border: 1px solid #262626; border-radius: 14px; background: var(--k1); }
+.cell > .cur { position: absolute; top: 24px; right: 18px; }
+.cell h3 { margin-bottom: 22px; padding-right: 58px; color: #fff; font-size: 1.2rem; font-weight: 700; line-height: 1.6; text-wrap: balance; }
+.cell .ord { display: block; margin-bottom: .2em; color: var(--lime); font-size: 2.3rem; font-weight: 800; line-height: 1.25; letter-spacing: -.03em; }
+.a .say { position: relative; margin: .2em 0 .7em; padding: 14px 16px 14px 42px; border: 1px solid var(--kline); border-radius: 12px; background: var(--k2); line-height: 1.65; }
+.a .say::before { content: ">"; position: absolute; left: 17px; top: 14px; font-family: var(--mono); color: var(--kmute); }
+.a blockquote { margin: 1.4em 0; padding: .2em 0 .2em 18px; border-left: 1px solid var(--lime); color: #fff; font-weight: 600; line-height: 2; text-wrap: pretty; }
+.a .close { padding-block: 64px 0; }
+.a .sign { margin-top: 40px; color: var(--kmute); font-size: .92rem; font-variant-numeric: tabular-nums; }
+.a .sign b { font-size: 1.1rem; color: #fff; }
+.a .turn { border-top-color: var(--kline); color: var(--kmute); font-size: .92rem; line-height: 1.6; }
+
+/* ───────── 뒤집기 스위치 ───────── */
+.sw { position: fixed; left: 50%; bottom: max(18px, env(safe-area-inset-bottom)); z-index: 10; translate: -50% 0; display: flex; align-items: center; gap: 11px; height: 54px; padding: 0 20px; border: 0; border-radius: 999px; font-size: .93rem; font-weight: 700; line-height: 1; white-space: nowrap; cursor: pointer; view-transition-name: sw; }
+.sw__track { position: relative; width: 58px; height: 32px; border-radius: 999px; }
+.sw__knob { position: absolute; view-transition-name: knob; }
+html[data-side="h"] .sw { font-family: var(--serif); background: var(--sheet); color: var(--ink); box-shadow: 0 14px 34px -14px rgba(74, 54, 22, .7), 0 2px 8px -3px rgba(74, 54, 22, .3); }
+html[data-side="h"] .sw__track { background: var(--paper-2); }
+html[data-side="h"] .sw__knob { top: 3px; left: 3px; width: 26px; height: 26px; border-radius: 50%; background: radial-gradient(circle at 31% 26%, #fff 0 6%, rgba(255,255,255,.4) 12%, transparent 28%), radial-gradient(circle at 46% 42%, #f0745c 0, var(--red) 50%, #9c2a17 100%); }
+html[data-side="h"] .sw__l--a { color: #8a8073; }
+html[data-side="h"] .sw:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+html[data-side="a"] .sw { font-family: var(--sans); background: var(--k2); color: #fff; box-shadow: 0 0 0 1px var(--kline); }
+html[data-side="a"] .sw__track { background: var(--k0); box-shadow: inset 0 0 0 1px var(--kline); }
+html[data-side="a"] .sw__knob { top: 7px; right: 9px; width: 11px; height: 18px; background: var(--lime); }
+html[data-side="a"] .sw__l--h { color: var(--kmute); }
+html[data-side="a"] .sw:focus-visible { outline: 2px solid var(--lime); outline-offset: 4px; }
+
+/* ───────── 화면 전체가 카드처럼 뒤집힌다 ───────── */
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition { background: #15120e; }
+  ::view-transition-old(root), ::view-transition-new(root) { mix-blend-mode: normal; }
+  ::view-transition-old(root) { animation: turn-out .3s cubic-bezier(.5, 0, .9, .45) both; }
+  ::view-transition-new(root) { animation: turn-in .56s cubic-bezier(.16, 1.16, .3, 1) .3s both; }
+  html[data-dir="back"]::view-transition-old(root) { animation-name: turn-out-r; }
+  html[data-dir="back"]::view-transition-new(root) { animation-name: turn-in-r; }
+  ::view-transition-group(sw), ::view-transition-group(knob) { animation-duration: .7s; animation-timing-function: cubic-bezier(.2, .9, .2, 1); }
+  ::view-transition-old(sw), ::view-transition-new(sw), ::view-transition-old(knob), ::view-transition-new(knob) { animation-duration: .5s; }
+}
+@keyframes turn-out { from { transform: perspective(1400px) rotateY(0) scale(1); filter: brightness(1); } to { transform: perspective(1400px) rotateY(-90deg) scale(.9); filter: brightness(.55); } }
+@keyframes turn-in { from { transform: perspective(1400px) rotateY(90deg) scale(.9); filter: brightness(.55); } to { transform: perspective(1400px) rotateY(0) scale(1); filter: brightness(1); } }
+@keyframes turn-out-r { from { transform: perspective(1400px) rotateY(0) scale(1); filter: brightness(1); } to { transform: perspective(1400px) rotateY(90deg) scale(.9); filter: brightness(.55); } }
+@keyframes turn-in-r { from { transform: perspective(1400px) rotateY(-90deg) scale(.9); filter: brightness(.55); } to { transform: perspective(1400px) rotateY(0) scale(1); filter: brightness(1); } }
+
+/* ───────── 넓은 화면 ───────── */
+@media (min-width: 760px) {
+  .hero { padding: 96px 56px 132px; }
+  .field { width: min(60vw, 720px); height: min(62svh, 560px); }
+  .h .field > i { --s: calc(var(--m) * 1.5); }
+  .h { font-size: 1.125rem; }
+  .a { font-size: 1.0625rem; }
+  .crumb { top: 28px; left: 56px; right: 56px; font-size: .86rem; }
+  .stack { gap: 36px; }
+  .room { padding: 54px 60px 52px; }
+  .room > .orb { top: 48px; right: 48px; }
+  .room h2 { font-size: 1.5rem; padding-right: 72px; }
+  .room .ord { font-size: 3.2rem; }
+  .cell { padding: 48px 56px 46px; }
+  .cell > .cur { top: 42px; right: 44px; }
+  .cell h3 { font-size: 1.32rem; padding-right: 72px; }
+  .cell .ord { font-size: 2.8rem; }
+  .letter { padding-block: 32px 88px; }
+  .close { padding-block: 88px 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═════════ 앞면 · Normal Version ═════════ -->
+<main class="h" data-face="h">
+  <header class="hero" data-flip data-k="hero">
+    <div class="field" aria-hidden="true">
+      <i class="orb" style="--x:76%;--y:27%;--m:108px;--c:var(--yellow)"></i>
+      <i class="orb" style="--x:41%;--y:50%;--m:56px;--c:var(--sky)"></i>
+      <i class="orb" style="--x:27%;--y:17%;--m:30px;--c:var(--pink)"></i>
+      <i class="orb" style="--x:89%;--y:77%;--m:42px;--c:var(--green)"></i>
+      <i class="orb" style="--x:59%;--y:85%;--m:24px;--c:var(--orange)"></i>
+      <i class="orb" style="--x:11%;--y:59%;--m:16px;--c:var(--blue)"></i>
+    </div>
+    <div class="hero__in">
+      <h1 class="names">
+        <span class="nm">구요한</span>
+        <span class="mid">
+          <button type="button" class="orb" data-flip aria-label="AI 축사로 뒤집기"></button>
+          <span class="hint"><svg viewBox="0 0 34 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 4C22 1 10 4 3 14"/><path d="M2 6l1 8 8-2"/></svg>구슬을 누르면 뒤집혀요</span>
+        </span>
+        <span class="nm">형혜지</span>
+      </h1>
+      <p class="lede">결혼을 축하합니다</p>
+      <p class="meta">2026년 11월 28일 토요일 · 조연당<br>한림대학교 미디어스쿨 안창현 드림</p>
+    </div>
+  </header>
+
+  <section class="letter col">
+    <div class="prose" data-src="intro">
+      <p class="hello" data-k="i0">안녕하세요,<br>한림대학교 미디어스쿨 안창현입니다.</p>
+      <p data-k="i1">이 글을 쓰는 2026-11-24일을 기준으로 제가 패스트캠퍼스에서 <code>지식관리 끝판왕, 옵시디언 바이블 by 구요한 교수</code>라는 강의를 패스트 캠퍼스에서 끊은지 1년 9개월 19일, <span class="n">657일 째</span>가 되었네요.</p>
+      <p data-k="i2">2025년 10월 24일 <code>경남 CMDS 컨퍼런스</code> 이틀차 오전에 구요한 대표님을 처음 만났습니다. 그게 제가 패스트 캠퍼스에서 강의를 끊은 지 <span class="n">261일째</span>의 일이었고, 2026-11-24에 이르기 까지 1년 1개월, <span class="n">397일째</span>가 되었습니다.</p>
+      <p data-k="i3">구요한 대표님과의 인연이 마크다운 기록이 쌓이듯, 하루 하루 지식과 인연이 함께 복리로 쌓이는 경험을 할 수 있었던 뜻깊은 시간들이었습니다.</p>
+      <p data-k="i4">이 글을 쓰는 시점에서 저는 어느 새 제 집사람과 만난지 <span class="n">1271일째</span>가 되었고, 집사람을 알고 지낸지는 20년이 넘었으며, 결혼을 한 지는 <span class="n">422일째</span>가 되었습니다.</p>
+      <p data-k="i5">저 또한 짧다면 짧고 길다면 긴 시간동안, 서로를 먼 발치에서 바라보는 평행선을 달리다 가정을 이루어 결혼 생활을 함께 해나가는 입장에서 오늘 같은 뜻 깊은 결혼식 날을 맞이하여 두 분을 위해 몇 가지 축사를 드리고자 합니다.</p>
+    </div>
+  </section>
+
+  <div class="stack">
+    <article class="room" style="--c:var(--red)" data-flip>
+      <button type="button" class="orb" data-flip aria-label="첫째를 AI 축사로 뒤집기"></button>
+      <h2 data-k="b1h"><span class="ord">첫째,</span> 서로가 다름을 인정하고 존중하는 가정을 이루셨으면 합니다.</h2>
+      <div class="prose">
+        <p data-k="b1a">연애 시절과 달리 결혼 생활은 서로를 알면 알 수록 서로 안 맞는 부분이 더 많다는 사실을 더 많이 발견하게 됩니다. 때로는 서로의 머리부터 발 끝까지 아예 다르다는 생각이 들기도 하지요. 연애 시절 내 몸이라도 내어줄 것처럼 하던 마음가짐이 어느 새 사라지고 "저 사람 왜 저럴까?"라는 생각에 화가 날 수도 있습니다.</p>
+        <p data-k="b1b">그럴 때면 명심하십시오. 화가 나는 것은 서로가 너무 가까워서 내 몸처럼 느껴지기 때문입니다.</p>
+        <p data-k="b1c"><cite>Aron, McLaughlin-Volpe, Mashek, Lewandowski, Wright &amp; Aron (2004)</cite>의 <span class="work">Including others in the self</span> 라는 연구에 따르면 배우자가 내 자아의 일부로 편입되면 상대방의 행동이나 결과가 곧 '나의 행동과 결과'처럼 처리된다고 합니다. 이 말인 즉슨 남편과 아내가 결혼 후에 서로에게 때로는 너무 화가 나는 이유는 <strong>서로 멀어서가 아니라 너무 가까워서</strong>입니다.</p>
+        <p data-k="b1d">남편이 빨래를 개는데 아내가 보기에는 빨래를 제대로 개지 않아 너무 화가 납니다. 왜 화가 날까요.</p>
+        <p data-k="b1e"><strong class="say">"팔아! 너 내 마음대로 왜 안 움직이니!"</strong> 라고 할 만큼 남편을 내 팔다리인 것처럼 가깝게 느껴서입니다.</p>
+        <p data-k="b1f">제가 좋아하는 <code>SoundSound 다니엘</code> 이라는 채널에서 그런 말을 하더군요.</p>
+        <p data-k="b1g"><strong class="say">"연인끼리 서로 너무 가까우면 무례해진다"</strong> 라고요.</p>
+      </div>
+    </article>
+
+    <article class="room" style="--c:var(--blue)" data-flip>
+      <button type="button" class="orb" data-flip aria-label="둘째를 AI 축사로 뒤집기"></button>
+      <h2 data-k="b2h"><span class="ord">둘째,</span> 서로의 밑바닥까지 사랑하는 마음을 가지십시오.</h2>
+      <div class="prose">
+        <p data-k="b2a">살다 보면 서로의 추한 모습, 기대에 못 미치는 모습을 필연적으로 많이 보게 됩니다. 그것이 어쩌면 서로의 사소한 취미나 습관일 수도 있고, 어쩌면 알고 싶지 않았던 TMI들을 자연스럽게 알게 되는 것일 수도 있습니다.</p>
+        <p data-k="b2b">서로의 가장 좋은 모습만을 보고 열렬히 사랑하는 것 보다는, 서로의 밑바닥까지도 받아주고 품어주는 모습을 보여줄 때, 부부간의 신뢰감은 더욱 견고해질 것이라 생각합니다.</p>
+        <p data-k="b2c">이 것은 저희 부부도 함께 살수록 많이 체감하는 것이기도 합니다.</p>
+      </div>
+    </article>
+
+    <article class="room" style="--c:var(--green)" data-flip>
+      <button type="button" class="orb" data-flip aria-label="셋째를 AI 축사로 뒤집기"></button>
+      <h2 data-k="b3h"><span class="ord">셋째,</span> 서로에게 너무 잘 하려고 하기 보다, 하지 말아야 할 것들을 명심하고 내가 먼저 한번 더 인내하고 용서하십시오.</h2>
+      <div class="prose">
+        <p data-k="b3a">근사한 데이트와 선물, 서로를 위한 깜짝 서프라이즈, 둘 만의 특별한 여행, 그런 것들도 물론 중요합니다. 하지만 그런 것들 100가지 보다 "하지 말아야 할 것" 1가지를 하지 않는 것이 중요합니다.</p>
+        <p data-k="b3b">고린도전서 13:4-7에 따르면</p>
+        <blockquote data-k="b3q">“사랑은 오래 참고 사랑은 온유하며 시기하지 아니하며 사랑은 자랑하지 아니하며 교만하지 아니하며 무례히 행하지 아니하며 자기의 유익을 구하지 아니하며 성내지 아니하며 악한 것을 생각하지 아니하며 불의를 기뻐하지 아니하며 진리와 함께 기뻐하고 모든 것을 참으며 모든 것을 믿으며 모든 것을 바라며 모든 것을 견디느니라.”</blockquote>
+        <p data-k="b3c">라고 하였습니다. 처음부터 끝까지 모든 구절이 인내에 관한 것입니다. 때로는 상대방이 너무 터무니 없는 것을 가지고 짜증을 낸다 하여도 나부터 인내하고 받아주십시오.</p>
+        <p data-k="b3d">그리고 항상 서로가 서로에게 감사하며 명심하십시오. <strong class="say brk">상대방도 나를 많이 참아주고 있구나</strong>라는 것을요.</p>
+        <p data-k="b3e">이것을 명심하면 아무리 크게 싸우는 일이 생기더라도 금세 서로 화해하고 감사하며 살아가는 날들이 이어질 것입니다.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="close col">
+    <div class="prose" data-src="outro">
+      <p data-k="o1">이렇게 쓰고 보니 고리타분한 이야기가 되었는데, 누가 보면 제가 한 20-30살은 더 많은 줄 알겠습니다.</p>
+      <p data-k="o2">하지만 저는 구요한 대표님과 함께 새로운 시대를 함께 개척해나가는 새 시대의 지식노동자 겸 동료로서, 그리고 저 또한 가정을 이루어 쌓아나가는 가장으로서, 오랫동안 두 분이서 해로하시는 모습을 지켜보며 함께 할 수 있었으면 합니다.</p>
+      <p data-k="o3">감사합니다.</p>
+    </div>
+    <p class="sign" data-k="sign">2026년 11월 24일 씀<b>한림대학교 미디어스쿨 안창현 드림</b></p>
+    <p class="turn"><button type="button" class="orb" style="--c:var(--yellow)" data-flip aria-label="AI 축사로 뒤집기"></button><span class="hint">뒷면에는 같은 축사가 AI의 말로 적혀 있어요</span></p>
+  </section>
+</main>
+
+<!-- ═════════ 뒷면 · AI Analogy Version ═════════ -->
+<main class="a" data-face="a">
+  <header class="hero" data-flip data-k="hero">
+    <p class="crumb"><span>01. Inbox</span><span>/</span><span>조연당 11-28-2026 구요한 형혜지 축하 글</span></p>
+    <div class="field" aria-hidden="true">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="27" y1="17" x2="41" y2="50"/><line x1="41" y1="50" x2="76" y2="27"/><line x1="27" y1="17" x2="76" y2="27"/><line x1="41" y1="50" x2="59" y2="85"/><line x1="76" y1="27" x2="89" y2="77"/><line x1="59" y1="85" x2="89" y2="77"/><line x1="11" y1="59" x2="41" y2="50"/></svg>
+      <b class="on" style="--x:76%;--y:27%;--s:18px"></b>
+      <b style="--x:41%;--y:50%;--s:12px"></b>
+      <b style="--x:27%;--y:17%;--s:8px"></b>
+      <b style="--x:89%;--y:77%;--s:10px"></b>
+      <b style="--x:59%;--y:85%;--s:7px"></b>
+      <b style="--x:11%;--y:59%;--s:6px"></b>
+    </div>
+    <div class="hero__in">
+      <h1 class="names">
+        <span class="nm m k">KooLaude</span>
+        <span class="mid">
+          <button type="button" class="cur" data-flip aria-label="일반 축사로 뒤집기"></button>
+          <span>커서를 누르면 앞면으로</span>
+        </span>
+        <span class="nm m g">Hyeji-PT</span>
+      </h1>
+      <p class="lede">결혼을 축하합니다</p>
+      <p class="meta">2026-11-28 SAT · 조연당<br>한림대학교 미디어스쿨 안창현 드림</p>
+    </div>
+  </header>
+
+  <section class="letter col">
+    <h2>결혼 축사 Intro 부분 (공통)</h2>
+    <div class="prose" data-copy="intro"></div>
+  </section>
+
+  <div class="stack">
+    <h2>AI Analogy Body - Version 2</h2>
+
+    <article class="cell" data-flip>
+      <button type="button" class="cur" data-flip aria-label="첫째를 일반 축사로 뒤집기"></button>
+      <h3 data-k="b1h"><span class="ord">첫째,</span> <b class="m k">KooLaude</b>와 <b class="m g">Hyeji-PT</b> 서로가 각자 서로 모델의 Boundary Condition을 알고 다름을 인정하셨으면 합니다.</h3>
+      <div class="prose">
+        <p data-k="b1a">연애 시절과 달리 결혼 생활은 서로를 알면 알 수록 <b class="m k">KooLaude</b>와 <b class="m g">Hyeji-PT</b>가 서로 기능상의 Boundary가 전혀 다른 영역에 특화되었다는 사실을 더 많이 발견하게 됩니다. 때로는 <b class="m k">KooLaude</b>와 <b class="m g">Hyeji-PT</b>가 서로 라이트/다크 스킨부터 UX/UI 버튼까지 아예 다르다는 생각이 들기도 하지요. 연애 시절 내 Token이라도 떼어줄 것처럼 하던 마음가짐이 어느 새 사라지고 "저 Reasoning Model은 왜 저럴까?"라는 생각에 화가 날 수도 있습니다.</p>
+        <p data-k="b1b">그럴 때면 명심하십시오. 화가 나는 것은 <b class="m k">KooLaude</b>와 <b class="m g">Hyeji-PT</b>가 너무 가까워서 두개가 동일한 회사의 구독 서비스 플랫폼 제품인 것처럼 느껴지기 때문입니다.</p>
+        <p data-k="b1c"><cite>Aron, McLaughlin-Volpe, Mashek, Lewandowski, Wright &amp; Aron (2004)</cite>의 <span class="work">Including others in the self</span> 라는 연구에 따르면 배우자가 내 자아의 일부로 편입되면 상대방의 행동이나 결과가 곧 '나의 행동과 결과'처럼 처리된다고 합니다. 이 말인 즉슨 <b class="m k">KooLaude</b>와 <b class="m g">Hyeji-PT</b>가 결혼 후에 서로에게 때로는 너무 화가 나는 이유는 <strong>서로 멀어서가 아니라 너무 가까워서</strong>입니다.</p>
+        <p data-k="b1d"><b class="m k">KooLaude</b>가 Laundry task를 수행하는데 <b class="m g">Hyeji-PT</b>가 보기에는 Laundry task를 내가 생각하는 순서의 Workflow대로 하지 않아서 너무 화가 납니다. 왜 화가 날까요.</p>
+        <p data-k="b1e"><strong class="say">"<b class="m k">KooLaude</b>아! 너 내가 말한 Skills Workflow대로 왜 안 움직이니!"</strong> 라고 할 만큼 <b class="m k">KooLaude</b> = <b class="m g">Hyeji-PT</b>로 동일 플랫폼 서비스로 느껴서입니다.</p>
+        <p data-k="b1f">제가 좋아하는 <code>SoundSound 다니엘</code> 이라는 채널에서 그런 말을 하더군요.</p>
+        <p data-k="b1g"><strong class="say">"연인끼리 서로 너무 가까우면 무례해진다"</strong> 라고요.</p>
+      </div>
+    </article>
+
+    <article class="cell" data-flip>
+      <button type="button" class="cur" data-flip aria-label="둘째를 일반 축사로 뒤집기"></button>
+      <h3 data-k="b2h"><span class="ord">둘째,</span> 서로의 Model output benchmark가 바닥인 지점을 허용하는 마음을 가지십시오.</h3>
+      <div class="prose">
+        <p data-k="b2a">살다 보면 <b class="m k">KooLaude</b>의 형편없는 low reasoning output, <b class="m g">Hyeji-PT</b>의 괴상한 Hallucination 등을 필연적으로 많이 보게 됩니다. 그것이 어쩌면 서로의 사소한 menu option 및 UX/UI 일수도 있고, 어쩌면 알고 싶지 않았던 hidden-parameter 들을 자연스럽게 알게 되는 것일 수도 있습니다.</p>
+        <p data-k="b2b">서로의 토큰을 퍼부어 만든 best task output을 열렬히 사랑하는 것 보다는, 서로의 형편없는 reasoning effort까지도 받아주고 품어주는 모습을 보여줄 때, <b class="m k">KooLaude</b> &amp; <b class="m g">Hyeji-PT</b>의 orchestration synergy는 더욱 견고해질 것이라 생각합니다.</p>
+        <p data-k="b2c">이 것은 저희 부부도 함께 살수록 많이 체감하는 것이기도 합니다.</p>
+      </div>
+    </article>
+
+    <article class="cell" data-flip>
+      <button type="button" class="cur" data-flip aria-label="셋째를 일반 축사로 뒤집기"></button>
+      <h3 data-k="b3h"><span class="ord">셋째,</span> <b class="m k">KooLaude</b>와 <b class="m g">Hyeji-PT</b>가 서로에게 token maxing을 하기보다, 나 자신을 먼저 harness engineering 하고 내가 먼저 한번 더 인내하고 용서하십시오.</h3>
+      <div class="prose">
+        <p data-k="b3a"><code class="blk">Token maxing result: best anniversary ever; surprise luxury; 5-star cruise hotel trip,</code> 그런 것들도 물론 중요합니다. 하지만 <code>100 token maxing results</code> 보다 <code>self-harness engineering</code>이 더 중요합니다.</p>
+        <p data-k="b3b">고린도전서 13:4-7에 따르면</p>
+        <blockquote data-k="b3q">“사랑은 오래 참고 사랑은 온유하며 시기하지 아니하며 사랑은 자랑하지 아니하며 교만하지 아니하며 무례히 행하지 아니하며 자기의 유익을 구하지 아니하며 성내지 아니하며 악한 것을 생각하지 아니하며 불의를 기뻐하지 아니하며 진리와 함께 기뻐하고 모든 것을 참으며 모든 것을 믿으며 모든 것을 바라며 모든 것을 견디느니라.”</blockquote>
+        <p data-k="b3c">라고 하였습니다. 처음부터 끝까지 모든 구절이 <code>self-harness engineering</code> 에 관한 것입니다. 때로는 상대방이 너무 터무니 없는 output을 가지고 hallucinate 하고 고집을 부리는 CLI session이 발생한다 하여도 나부터 self-harness하고 받아주십시오.</p>
+        <p data-k="b3d">그리고 항상 <b class="m k">KooLaude</b>와 <b class="m g">Hyeji-PT</b>가 서로에게 감사하며 명심하십시오. <strong class="say brk">상대방도 나의 hallucination과 context rot을 많이 tolerate 하고 있구나</strong>라는 것을요.</p>
+        <p data-k="b3e">이것을 명심하면 아무리 장문의 angry prompt 를 주고 받는 CLI session이 생기더라도 금세 archive 하며 서로의 구독 서비스에 없는 modality를 감사하며 살아가는 날들이 이어질 것입니다.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="close col">
+    <h2>결론 부분 (공통)</h2>
+    <div class="prose" data-copy="outro"></div>
+    <p class="sign" data-k="sign">2026-11-24<b>한림대학교 미디어스쿨 안창현 드림</b></p>
+    <p class="turn"><button type="button" class="cur" data-flip aria-label="일반 축사로 뒤집기"></button><span>앞면에는 같은 축사가 사람의 말로 적혀 있습니다</span></p>
+  </section>
+</main>
+
+<button type="button" class="sw" role="switch" aria-checked="false" aria-label="AI 축사로 보기" data-flip>
+  <span class="sw__l sw__l--h">일반 축사</span>
+  <span class="sw__track" aria-hidden="true"><span class="sw__knob"></span></span>
+  <span class="sw__l sw__l--a">AI 축사</span>
+</button>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  const theme = document.querySelector('meta[name="theme-color"]');
+  const sw = document.querySelector('.sw');
+  const face = side => document.querySelector(`[data-face="${side}"]`);
+
+  // 인트로와 결론은 앞뒤가 같은 글이라 원고를 한 번만 두고 뒷면에 그대로 옮긴다.
+  document.querySelectorAll('[data-copy]').forEach(to => {
+    const from = document.querySelector(`[data-src="${to.dataset.copy}"]`);
+    if (from) to.innerHTML = from.innerHTML;
+  });
+
+  const sync = () => {
+    const ai = root.dataset.side === 'a';
+    theme.content = ai ? '#000000' : '#f7f3ea';
+    sw.setAttribute('aria-checked', String(ai));
+    try { history.replaceState(null, '', ai ? '#ai' : location.pathname + location.search); } catch (e) {}
+  };
+  sync();
+
+  // 처음 뒤집을 때 글꼴이 늦게 붙지 않도록, 안 보이는 면의 글꼴을 미리 받아 둔다.
+  if (document.fonts && document.fonts.load) {
+    const ai = face('a').textContent, hu = face('h').textContent;
+    [['400', '"Pretendard Variable"', ai], ['700', '"Pretendard Variable"', ai], ['800', '"Pretendard Variable"', ai],
+     ['500', '"JetBrains Mono"', ai], ['700', '"JetBrains Mono"', ai], ['800', '"JetBrains Mono"', ai],
+     ['400', '"Gowun Batang"', hu], ['700', '"Gowun Batang"', hu], ['400', 'Gaegu', hu], ['700', '"Libre Caslon Text"', hu]]
+      .forEach(([w, f, t]) => document.fonts.load(`${w} 16px ${f}`, t).catch(() => {}));
+  }
+
+  // 읽던 문단을 기억해 두었다가, 뒤집은 뒤 짝이 되는 문단을 같은 높이에 맞춘다.
+  const reading = () => {
+    const line = innerHeight * 0.32;
+    let best = null, gap = Infinity;
+    face(root.dataset.side).querySelectorAll('[data-k]').forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight) return;
+      const d = Math.abs(r.top - line);
+      if (d < gap) { gap = d; best = el; }
+    });
+    return best && { k: best.dataset.k, y: best.getBoundingClientRect().top };
+  };
+  const swap = () => {
+    const at = reading();
+    root.dataset.side = root.dataset.side === 'a' ? 'h' : 'a';
+    if (at) {
+      const twin = face(root.dataset.side).querySelector(`[data-k="${at.k}"]`);
+      if (twin) scrollBy(0, twin.getBoundingClientRect().top - at.y);
+    }
+    sync();
+  };
+
+  let busy = false;
+  const flip = () => {
+    if (busy) return;
+    busy = true;
+    root.classList.add('turned');
+    root.dataset.dir = root.dataset.side === 'h' ? 'fwd' : 'back';
+    if (document.startViewTransition) {
+      document.startViewTransition(swap).finished.finally(() => { busy = false; });
+    } else {
+      root.classList.add('fade');
+      setTimeout(() => { swap(); root.classList.remove('fade'); busy = false; }, 200);
+    }
+  };
+
+  document.addEventListener('click', e => {
+    if (!e.target.closest('[data-flip]')) return;
+    if (!e.target.closest('button') && String(getSelection()).trim()) return; // 글을 긁는 중이면 뒤집지 않는다
+    flip();
+  });
+})();
+</script>
+</body>
+</html>
