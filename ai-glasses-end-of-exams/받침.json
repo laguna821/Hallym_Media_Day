@@ -1,0 +1,601 @@
+{
+  "meta": {
+    "script": "대본.json",
+    "title": "AI 안경과 시험의 종말 | 단속할수록 드러나는 제도의 수명",
+    "story": "제63회 세무사 시험 수석 합격자의 초소형 카메라 부정행위와 세계적 단속 군비경쟁을 출발점으로, AI 시대에 닫힌 방의 정답 맞히기 시험 제도 자체가 수명을 다했음을 역사와 수능 설계자의 증언으로 짚는 10분 에세이형 다큐.",
+    "checked_on": "2026-11-23"
+  },
+  "sources": [
+    {
+      "id": "B1",
+      "label": "연합뉴스, 세무사시험 160문제중 1개만 틀린 수석…'스마트안경' 의혹 제기 / 자수 보도, 2026.11.12/15",
+      "url": "https://www.yna.co.kr/view/AKR20261112172800530",
+      "tier": "2차",
+      "access": "열림",
+      "accessed": "2026-11-23",
+      "status": "직접 확인 (일부는 발췌로 확인)",
+      "checked": "160문제 중 1문제 오답(397.5점), 세법학개론 평균 30.18점 vs 100점, 11/15 유튜브 자백(초소형 카메라+AI+스마트폰)",
+      "interest": ""
+    },
+    {
+      "id": "B2",
+      "label": "한국산업인력공단, 제63회 세무사시험 AI기기 부정행위 관련 공단 입장, 2026.11.15",
+      "url": "https://webzine.hrdkorea.or.kr/section/press/view?id=13804",
+      "tier": "1차 기록",
+      "access": "열림",
+      "accessed": "2026-11-23",
+      "status": "직접 확인",
+      "checked": "공단 공식 사과, 업무방해 고소, AI 인스펙터 확대·안경 전수조사·전파탐지기 도입 검토 전문",
+      "interest": "시험 주관 당사자"
+    },
+    {
+      "id": "B3",
+      "label": "아주경제, [단독] '스마트 안경' 정밀 단속망 폈지만…세무사 수석 '초소형 카메라'엔 속수무책, 2026.11.18",
+      "url": "https://www.ajunews.com/view/20261118095419338",
+      "tier": "1차 기록",
+      "access": "열림",
+      "accessed": "2026-11-23",
+      "status": "직접 확인",
+      "checked": "박수민 의원실 요구자료 기반: 7/18 2차 시험 20개 시험장 361개 실 스마트안경 교육자료(메타 레이벤·오클리·알눈), 적발 0건",
+      "interest": ""
+    },
+    {
+      "id": "B4",
+      "label": "한국산업인력공단, 세무사 제1차 시험 전자통신기기 관리 미흡 관련 보도설명자료, 2026.11.20",
+      "url": "https://webzine.hrdkorea.or.kr/section/press/view?id=13807&page=1",
+      "tier": "1차 기록",
+      "access": "열림",
+      "accessed": "2026-11-23",
+      "status": "직접 확인",
+      "checked": "10/31 공인중개사 269개 시험장 순회점검 스마트안경 1명 적발, 11/21 경비지도사 종합대책 전문",
+      "interest": "시험 주관 당사자"
+    },
+    {
+      "id": "B5",
+      "label": "BBC News 코리아, 스마트 안경 : '수능 연기 없다'…AI 부정행위 속출에 교육부 '비상', 2026.11.16",
+      "url": "https://www.bbc.com/korean/articles/ckr5g6ng9115o",
+      "tier": "2차",
+      "access": "열림",
+      "accessed": "2026-11-23",
+      "status": "직접 확인 (일부는 발췌로 확인)",
+      "checked": "수능 1,312개 시험장 전담인력 배치, 기술자격 6건, 토익 2건, 시립대·연세대 논술, 중·고교 내신 4건",
+      "interest": ""
+    },
+    {
+      "id": "B6",
+      "label": "영국 Ofqual, Malpractice 2025 통계(2025.12.11) 및 Sir Ian Bauckham 서한(2026.11.18)",
+      "url": "https://www.gov.uk/government/publications/letter-to-awarding-organisations-about-misuse-of-ai-and-wearable-technology/letter-to-awarding-organisations-about-artificial-intelligence-in-non-exam-assessments-and-misuse-of-wearable-technology",
+      "tier": "공식 통계",
+      "access": "열림",
+      "accessed": "2026-11-23",
+      "status": "직접 확인",
+      "checked": "2025 여름 학생 부정행위 중 휴대폰·통신기기 2,225건(44.3%), 2026.11.18 서한 전문 확인",
+      "interest": "영국 시험 규제기관"
+    },
+    {
+      "id": "B7",
+      "label": "이윤미(홍익대), 교육에서 평가정책의 역사와 미래, 2015 / 이욱연(서강대), 2023",
+      "url": "https://21erick.org/wp-content/uploads/2020/05/%EA%B5%90%EC%9C%A1%EC%97%90%EC%84%9C-%ED%8F%89%EA%B0%80%EC%A0%95%EC%B1%85%EC%9D%98-%EC%97%AD%EC%82%AC%EC%99%80-%EB%AF%B8%EB%9E%98-2015.pdf",
+      "tier": "논문",
+      "access": "열림",
+      "accessed": "2026-11-23",
+      "status": "직접 확인 (일부는 발췌로 확인)",
+      "checked": "1845년 보스턴 표준화 시험, 1905년 비네 검사·중국 과거제 폐지(한국 1894년), 가드너 형식적 vs 도제적 모형",
+      "interest": ""
+    },
+    {
+      "id": "B8",
+      "label": "한겨레, 'AI 시대, 1점 차 줄 세우기 수능 폐지해야'…박도순 초대 평가원장 인터뷰, 2026.11.23",
+      "url": "https://www.hani.co.kr/arti/society/schooling/1288496.html",
+      "tier": "1차 기록",
+      "access": "열림",
+      "accessed": "2026-11-23",
+      "status": "직접 확인",
+      "checked": "박도순(84) 인터뷰 전문 직접 열람 및 인용문 3건 글자 대조",
+      "interest": ""
+    },
+    {
+      "id": "B9",
+      "label": "연합뉴스, AI가 강타한 '시험공화국' 민낯…'평가 방식 전환 고민해야', 2026.11.20",
+      "url": "https://www.yna.co.kr/view/AKR20261119166800004",
+      "tier": "2차",
+      "access": "열림",
+      "accessed": "2026-11-23",
+      "status": "직접 확인 (일부는 발췌로 확인)",
+      "checked": "11/19 수능 당일 리트 첫 만점자 이진우(32) 씨 사망 사건 및 전문가 제언",
+      "interest": ""
+    }
+  ],
+  "cards": [
+    {
+      "id": "c02",
+      "text": "160개의 문항 가운데 / 틀린 것은 단 하나였다",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B1"
+      ],
+      "where": "연합뉴스 2026.11.12 보도",
+      "evidence": "1차 시험 4과목 160문제 중 단 한 문제만 틀리는 이례적인 고득점을 기록",
+      "conditions": "제63회 세무사 1차 시험(2026.04.25)",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c03",
+      "text": "응시자 평균 30점대인 과목에서 / 홀로 100점을 받은 수석 합격자",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B1"
+      ],
+      "where": "연합뉴스 2026.11.12 보도",
+      "evidence": "세법학개론은 응시자 1만6천856명의 평균 점수가 30.18점에 불과했다. 100점을 받은 A씨를 제외하면 90점 이상을 받은 응시자가 한명도 없었다",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c09",
+      "text": "이미 당국은 두 달 뒤 2차 시험에 / 정밀 단속망을 깔았다",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B3"
+      ],
+      "where": "아주경제 2026.11.18 (박수민 의원실 자료)",
+      "evidence": "산인공은 지난 7월 18일 시행된 세무사 제2차 시험을 앞두고 전국 20개 시험장, 361개 시험실에 '스마트 안경 관련 교육 자료'를 대대적으로 배포",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c10",
+      "text": "시중 스마트 안경 기종마다 / 렌즈 위치까지 파란 선으로 표시해",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B3"
+      ],
+      "where": "아주경제 2026.11.18",
+      "evidence": "메타 레이벤(GEN2), 고글 형태인 메타 오클리를 비롯해 시어스랩 알눈 등 기종 사진이 수록됐으며 카메라 렌즈 위치를 파란색 테두리로 강조했다",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c13",
+      "text": "수석 합격자가 시험장에 들고 간 것은 / 스마트 안경이 아니었다",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B1",
+        "B3"
+      ],
+      "where": "연합뉴스 11.15 / 아주경제 11.18",
+      "evidence": "A씨는 안경 형태가 아닌 별도의 초소형 카메라를 활용해 현장 감독망의 사각지대를 파고들었다",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c15",
+      "text": "1차와 2차 두 번의 시험 내내 / 감독일지 적발은 0건이었다",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B3"
+      ],
+      "where": "아주경제 2026.11.18",
+      "evidence": "1차 시험(서울 용마중 17실)과 2차 시험(서울반도체고 19실) 내내 부정행위 적발 건수와 의심 신고는 '0건'이었고 감독일지에도 특이사항은 기록되지 않았다",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c18",
+      "text": "국가기술자격 6건, 토익 2건 / 대학 논술과 중·고교 내신 4건까지",
+      "verdict": "받쳐진다",
+      "strength": "단일 출처",
+      "src": [
+        "B5"
+      ],
+      "where": "BBC News 코리아 2026.11.16",
+      "evidence": "올해 산인공 국가자격시험 적발 6건, 토익 5월 2명 적발, 시립대·연세대 논술 각 적발, 전국 중·고교 내신 부정행위 4건",
+      "conditions": "2026년 11월 16일 보도 기준",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c19",
+      "text": "수능 날에는 전국 1,312개 시험장에 / 안경 감별 전담 인력이 배치됐다",
+      "verdict": "받쳐진다",
+      "strength": "단일 출처",
+      "src": [
+        "B5"
+      ],
+      "where": "BBC News 코리아 2026.11.16",
+      "evidence": "올해 전국 1312개 수능 시험장에 스마트 안경 판별 전담 인력을 1명씩 배치하기로 했다",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c20",
+      "text": "바다 건너 영국에서도 한 해 적발의 / 44.3%가 통신·스마트 기기였다",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B6"
+      ],
+      "where": "Ofqual Summer 2025 Malpractice Report",
+      "evidence": "For student malpractice, 44.3% of all cases involved mobile phone and other communication device offences (2,225 cases out of 5,025)",
+      "conditions": "영국 GCSE, AS, A level 2025 여름 시험",
+      "calc": "2225/5025 ≈ 44.3%",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c22",
+      "text": "“우리는 더 이상 감독관에게만 / 의존할 수 없다.”",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B6"
+      ],
+      "where": "Ofqual Chief Regulator Letter 2026.11.18, Section 2",
+      "evidence": "But we cannot rely on invigilators alone.",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c37",
+      "text": "1,400여 년 전 수나라가 연 과거제는 / 집안 대신 글 실력으로 관리를 뽑던 혁신이었다",
+      "verdict": "받쳐진다",
+      "strength": "단일 출처",
+      "src": [
+        "B7"
+      ],
+      "where": "이욱연(서강대) 2023 칼럼",
+      "evidence": "1,500년 전 중국 수나라에서 기원. 귀족 권력 해체와 세습 대신 실력을 보고 관리를 뽑기 위해 도입",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c41",
+      "text": "천 년을 넘게 버틴 과거제도 / 시대의 조건이 바뀌자 결국 폐지됐다",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B7"
+      ],
+      "where": "이윤미(2015) 연구보고서",
+      "evidence": "동아시아 근대화 과정에서 과거시험이 폐지되는 것(한국에서 1894년, 중국에서 1905년)",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c42",
+      "text": "교육학자 가드너는 이를 / 도제식 평가와 구분되는 형식적 시험이라 불렀다",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B7"
+      ],
+      "where": "이윤미(2015), Gardner(1992) 인용",
+      "evidence": "가드너는 형식적 시험 모델(formal testing model)과 도제적 모델(apprenticeship model)을 구분하고 탈맥락화한 시험을 비판",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c48",
+      "text": "2026년 11월 19일 수능 날 / 법학적성시험 첫 만점자가 의혹 속에 숨졌다",
+      "verdict": "받쳐진다",
+      "strength": "단일 출처",
+      "src": [
+        "B9"
+      ],
+      "where": "연합뉴스 2026.11.20 보도",
+      "evidence": "리트 만점자 이진우(32) 씨는 수능 당일인 19일 공개 검증을 예고했다가 숨진 채 발견",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c51",
+      "text": "“AI가 물어보면 대답할 수 있는 것을 / 시험문제로 내는 게 타당한지 따져봐야 한다.”",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B8"
+      ],
+      "where": "한겨레 2026.11.23 박도순 인터뷰",
+      "evidence": "어떤 식으로 시험의 부정을 막느냐 이전에, 인공지능이 물어보면 대답할 수 있는 것을 시험문제로 내는게 타당한지 먼저 따져봐야 한다",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c52",
+      "text": "그는 적어도 20점의 측정오차가 있는 시험이 / 1점 차로 당락을 가른다고 짚었다",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B8"
+      ],
+      "where": "한겨레 2026.11.23 박도순 인터뷰",
+      "evidence": "수능도 내가 보기엔 적어도 20점의 오차가 있는데, 1점 차이로 대학에 붙고 떨어진다",
+      "conditions": "박도순 전 원장 견해",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c53",
+      "text": "“이건 공정하다고 할 수 있을지는 몰라도 / 타당성은 전혀 없다.”",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B8"
+      ],
+      "where": "한겨레 2026.11.23 박도순 인터뷰",
+      "evidence": "이건 공정하다고 할 수 있을지는 몰라도 타당성은 전혀 없다",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    },
+    {
+      "id": "c54",
+      "text": "“공정성을 앞세우면, 가위바위보에서 / 지는 사람이 떨어진다고 해도 그만이다.”",
+      "verdict": "받쳐진다",
+      "strength": "확정",
+      "src": [
+        "B8"
+      ],
+      "where": "한겨레 2026.11.23 박도순 인터뷰",
+      "evidence": "공정성을 앞세우면, 가위바위보에서 지는 사람이 떨어진다고 해도 그만",
+      "conditions": "",
+      "calc": "",
+      "problem": "",
+      "fix": "",
+      "label": "",
+      "must_keep": "",
+      "alternatives": []
+    }
+  ],
+  "hinges": [
+    {
+      "what": "첫 꺾임",
+      "cards": [
+        "c12",
+        "c13",
+        "c14",
+        "c15"
+      ],
+      "searched": "한국산업인력공단 11/15·11/20 보도자료 + 박수민 의원실 아주경제 11/18",
+      "found": "공단도 1차 감독 매뉴얼 미흡과 7월 2차 스마트안경 교육 배포 사실을 인정했고, 수석 합격자가 별도 초소형 카메라를 써서 1·2차 적발 0건으로 통과한 점이 일치함",
+      "verdict": "버틴다",
+      "condition": "",
+      "gap": "c10~c15에서 파란 테두리 단속망 vs 붉은 점 사각지대 도해로 보임"
+    },
+    {
+      "what": "둘째 꺾임",
+      "cards": [
+        "c25",
+        "c26",
+        "c31",
+        "c32",
+        "c34"
+      ],
+      "searched": "AI 시대 시험 무용론 반론 (양정호 교수 등 관리강화론·채점공정성 반론)",
+      "found": "서·논술형 전환 시 채점 공정성 논란이 크다는 반론은 있으나, 기존 객관식·단순 정답형 폐쇄 시험의 타당성 위기 자체는 양측 모두 인정",
+      "verdict": "버틴다",
+      "condition": "",
+      "gap": "c31~c34 닫힌 사각형 벽 관통 도해로 보임"
+    },
+    {
+      "what": "마지막 한 줄",
+      "cards": [
+        "c61"
+      ],
+      "searched": "훅(c01, c04~c06)의 '안경'과 '종이 한 장' 되받기 점검",
+      "found": "새 정보 없이 훅의 두 사물을 되받으며 제도의 수명을 묻는 질문으로 닫음",
+      "verdict": "버틴다",
+      "condition": "",
+      "gap": ""
+    }
+  ],
+  "quotes": [
+    {
+      "card": "c22",
+      "screen": "“우리는 더 이상 감독관에게만 의존할 수 없다.”",
+      "original": "But we cannot rely on invigilators alone.",
+      "speaker": "이언 보컴 영국 Ofqual 최고규제책임자",
+      "said": "2026-11-18",
+      "where": "GOV.UK 공식 서한 2절",
+      "earliest": "",
+      "form": "번역",
+      "verified": "원문 대조",
+      "note": ""
+    },
+    {
+      "card": "c51",
+      "screen": "“AI가 물어보면 대답할 수 있는 것을 시험문제로 내는 게 타당한지 따져봐야 한다.”",
+      "original": "어떤 식으로 시험의 부정을 막느냐 이전에, 인공지능이 물어보면 대답할 수 있는 것을 시험문제로 내는게 타당한지 먼저 따져봐야 한다",
+      "speaker": "박도순 초대 한국교육과정평가원장",
+      "said": "2026-11-22",
+      "where": "한겨레 2026-11-23 인터뷰",
+      "earliest": "",
+      "form": "줄임",
+      "verified": "원문 대조",
+      "note": ""
+    },
+    {
+      "card": "c53",
+      "screen": "“이건 공정하다고 할 수 있을지는 몰라도 타당성은 전혀 없다.”",
+      "original": "이건 공정하다고 할 수 있을지는 몰라도 타당성은 전혀 없다",
+      "speaker": "박도순 초대 한국교육과정평가원장",
+      "said": "2026-11-22",
+      "where": "한겨레 2026-11-23 인터뷰",
+      "earliest": "",
+      "form": "원문",
+      "verified": "원문 대조",
+      "note": ""
+    },
+    {
+      "card": "c54",
+      "screen": "“공정성을 앞세우면, 가위바위보에서 지는 사람이 떨어진다고 해도 그만이다.”",
+      "original": "공정성을 앞세우면, 가위바위보에서 지는 사람이 떨어진다고 해도 그만",
+      "speaker": "박도순 초대 한국교육과정평가원장",
+      "said": "2026-11-22",
+      "where": "한겨레 2026-11-23 인터뷰",
+      "earliest": "",
+      "form": "원문",
+      "verified": "원문 대조",
+      "note": ""
+    }
+  ],
+  "disagreements": [
+    {
+      "about": "수능 등 폐쇄형 시험 폐지/대체 여부",
+      "positions": [
+        {
+          "says": "자격시험으로 되돌리거나 폐지하고 대학 자율·과정 중심으로 전환해야 한다 (박도순·전교조)",
+          "src": [
+            "B8"
+          ]
+        },
+        {
+          "says": "서·논술형도 AI 부정행위와 채점 공정성 논란이 있으므로 시험 관리·보안 투자가 우선이다 (양정호·박남기)",
+          "src": [
+            "B5"
+          ]
+        }
+      ],
+      "cards": [
+        "c55",
+        "c57"
+      ],
+      "handling": "대안을 단정하지 않고, 폐쇄형 정답 맞히기 시험의 한계와 '다른 질문'의 필요성으로 열어둠"
+    }
+  ],
+  "extras": [
+    {
+      "what": "공단 7월 교육자료 속 스마트안경 기종(메타 레이벤 GEN2, 메타 오클리, 시어스랩 알눈)",
+      "src": [
+        "B3"
+      ],
+      "where": "아주경제 2026.11.18",
+      "evidence": "파란색 테두리로 렌즈 위치 강조",
+      "fits": "c10 구석 표기 및 도해 반영 완료"
+    },
+    {
+      "what": "10월 31일 공인중개사 시험 269개 시험장 순회점검으로 스마트안경 1명 적발",
+      "src": [
+        "B4"
+      ],
+      "where": "공단 11.20 보도설명자료",
+      "evidence": "매 교시 순회점검 실시, 1명 적발",
+      "fits": "c24 주변 대조 자료"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "V1",
+      "card": "c09",
+      "what": "공단 제63회 세무사 2차 스마트안경 교육자료 도해",
+      "kind": "문서",
+      "holder": "한국산업인력공단 / 박수민 의원실",
+      "url": "https://www.ajunews.com/view/20261118095419338",
+      "file": "모션 도해로 재구성(SVG)",
+      "credit": "한국산업인력공단 교육자료 재구성",
+      "license": "확인 필요",
+      "use": "화면 후보",
+      "verified": "기사 내 설명과 대조"
+    },
+    {
+      "id": "V2",
+      "card": "c21",
+      "what": "영국 Ofqual 최고규제책임자 2026.11.18 공식 서한",
+      "kind": "문서",
+      "holder": "GOV.UK / Ofqual",
+      "url": "https://www.gov.uk/government/publications/letter-to-awarding-organisations-about-misuse-of-ai-and-wearable-technology/letter-to-awarding-organisations-about-artificial-intelligence-in-non-exam-assessments-and-misuse-of-wearable-technology",
+      "file": "영문 원문 캡처(SVG/HTML)",
+      "credit": "Ofqual (Open Government Licence v3.0)",
+      "license": "Open Government Licence v3.0",
+      "use": "화면 후보",
+      "verified": "원문 직접 열람 대조"
+    }
+  ],
+  "unverified": []
+}

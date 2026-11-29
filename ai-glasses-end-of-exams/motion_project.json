@@ -1,0 +1,210 @@
+{
+  "schema_version": "4.1.0",
+  "direction_contract": "object-first-v1",
+  "editorial_plan": "shot-intent-v1",
+  "project": {
+    "id": "ai-glasses-end-of-exams",
+    "title": "AI 안경과 시험의 종말 | 단속할수록 드러나는 제도의 수명",
+    "format": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_sec": 600
+    },
+    "engine": "cpu-svg-chromium-ffmpeg",
+    "text_track": {
+      "mode": "post-composite",
+      "pos": "center",
+      "font_sans": "Pretendard Light",
+      "font_serif": "Noto Serif KR",
+      "size_px": 54,
+      "color": "#F8FAFC"
+    },
+    "palette": {
+      "bg": "#0B0D10",
+      "accent_blue": "#3B82F6",
+      "accent_red": "#EF4444",
+      "fg": "#F8FAFC",
+      "muted": "#64748B"
+    }
+  },
+  "audio": {
+    "music_source_policy": "existing-recordings-only",
+    "tracks": [
+      {
+        "id": "M1",
+        "origin": "existing-recording",
+        "title": "Crypto",
+        "artist": "Kevin MacLeod",
+        "license": "CC BY 4.0",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crypto.mp3",
+        "bpm": 80,
+        "duration_sec": 204,
+        "start_sec": 17,
+        "end_sec": 221,
+        "fade_in": 2.0,
+        "fade_out": 3.0
+      },
+      {
+        "id": "M2",
+        "origin": "existing-recording",
+        "title": "Distant Tension",
+        "artist": "Kevin MacLeod",
+        "license": "CC BY 4.0",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Distant%20Tension.mp3",
+        "bpm": null,
+        "duration_sec": 228,
+        "start_sec": 240,
+        "end_sec": 456,
+        "fade_in": 1.5,
+        "fade_out": 3.0
+      },
+      {
+        "id": "M3",
+        "origin": "existing-recording",
+        "title": "On the Passing of Time",
+        "artist": "Kevin MacLeod",
+        "license": "CC BY 4.0",
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/On%20the%20Passing%20of%20Time.mp3",
+        "bpm": 80,
+        "duration_sec": 225,
+        "start_sec": 456,
+        "end_sec": 600,
+        "fade_in": 2.0,
+        "fade_out": 5.0,
+        "note": "끝부분(02:24 이후) 자연스러운 피아노 잔향에 c61~c63 정렬"
+      }
+    ],
+    "sfx": [
+      {
+        "id": "SFX1",
+        "at_sec": 0.5,
+        "desc": "시험지 넘기는 미세한 종이 마찰음"
+      },
+      {
+        "id": "SFX2",
+        "at_sec": 92.0,
+        "desc": "c12 '그런데' 꺾임 저음 서브 붐"
+      },
+      {
+        "id": "SFX3",
+        "at_sec": 240.0,
+        "desc": "c25 '하지만' 꺾임 정적 전환"
+      }
+    ]
+  },
+  "sequences": [
+    {
+      "id": "b1",
+      "name": "구획 1: 훅과 제목",
+      "intent": "이상한 점수 하나와 안경 실루엣으로 문을 열고 주제를 밝힌다",
+      "cards": [
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "id": "b2",
+      "name": "구획 2: 단속의 역설",
+      "intent": "안경을 막기 위해 361개 시험실을 교육했으나 초소형 카메라에 뚫린 사실을 드러낸다",
+      "cards": [
+        "c08",
+        "c09",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "b3",
+      "name": "구획 3: 세계의 기술 전쟁",
+      "intent": "한국과 영국·중국 시험장이 벌이는 끝없는 단속 군비경쟁을 보여준다",
+      "cards": [
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ]
+    },
+    {
+      "id": "b4",
+      "name": "구획 4: 둘째 꺾임과 개념",
+      "intent": "단속이 성공해도 남는 본질적 물음, 폐쇄형 시험의 전제 붕괴를 명명한다",
+      "cards": [
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29",
+        "c30",
+        "c31",
+        "c32",
+        "c33",
+        "c34",
+        "c35"
+      ]
+    },
+    {
+      "id": "b5",
+      "name": "구획 5: 역사의 거울",
+      "intent": "1,400년 전 과거제와 20세기 표준화 시험이 태어난 조건과 폐지된 이유를 짚는다",
+      "cards": [
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45",
+        "c46"
+      ]
+    },
+    {
+      "id": "b6",
+      "name": "구획 6: 창시자의 일침",
+      "intent": "1점 차 줄 세우기의 비극과 33년 전 수능 설계자의 증언을 대조한다",
+      "cards": [
+        "c47",
+        "c48",
+        "c49",
+        "c50",
+        "c51",
+        "c52",
+        "c53",
+        "c54",
+        "c55",
+        "c56"
+      ]
+    },
+    {
+      "id": "b7",
+      "name": "구획 7: 결말과 여운",
+      "intent": "보안 검색대가 된 시험장을 비추고 훅의 안경과 종이 한 장으로 되받는다",
+      "cards": [
+        "c57",
+        "c58",
+        "c59",
+        "c60",
+        "c61",
+        "c62",
+        "c63"
+      ]
+    }
+  ]
+}
