@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI 안경과 시험의 종말 — 1080p</title>
+<meta name="description" content="단속할수록 드러나는 제도의 수명. 10분(600초) 모션그래픽 1080p 완성본 바로 재생.">
+<meta property="og:title" content="AI 안경과 시험의 종말">
+<meta property="og:description" content="단속할수록 드러나는 제도의 수명 · 1920×1080 · 10:00">
+<meta property="og:image" content="assets/scene_glasses.png">
+<meta property="og:type" content="video.other">
+<link rel="image_src" href="assets/scene_glasses.png">
+<style>
+  :root {
+    --bg: #08090a;
+    --bg-soft: #101214;
+    --line: #232629;
+    --line-soft: #1a1d20;
+    --text: #eceff2;
+    --muted: #9aa3ab;
+    --dim: #6f787f;
+    --accent: #4ea3ff;
+    --accent-soft: rgba(78, 163, 255, .14);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(900px 480px at 50% -12%, rgba(78,163,255,.10), transparent 70%),
+      var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", -apple-system,
+      BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", system-ui, sans-serif;
+    line-height: 1.65;
+    letter-spacing: -.01em;
+    word-break: keep-all;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    width: 100%;
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: clamp(20px, 4vw, 48px) clamp(16px, 4vw, 32px) 64px;
+  }
+
+  /* ── header ── */
+  header { margin-bottom: clamp(16px, 2.4vw, 26px); }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 12px; font-weight: 600; letter-spacing: .12em;
+    color: var(--accent); text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .eyebrow::before {
+    content: ""; width: 6px; height: 6px; border-radius: 50%;
+    background: var(--accent); box-shadow: 0 0 12px var(--accent);
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(1.6rem, 5vw, 2.6rem);
+    line-height: 1.25;
+    letter-spacing: -.03em;
+    font-weight: 800;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--muted);
+    font-size: clamp(.95rem, 2.4vw, 1.05rem);
+  }
+  .badges {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    margin-top: 16px;
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 5px 11px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--bg-soft);
+    color: var(--muted);
+    font-size: 12.5px;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .badge b { color: var(--text); font-weight: 600; }
+
+  /* ── player ── */
+  .player-frame {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #000;
+    border: 1px solid var(--line);
+    box-shadow: 0 24px 60px rgba(0,0,0,.55);
+  }
+  video#player {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    border-radius: 12px;
+    display: block;
+    object-fit: contain;
+  }
+
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 10px;
+    margin: 18px 0 0;
+  }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 11px 16px;
+    border-radius: 10px;
+    font-size: 14px; font-weight: 600;
+    text-decoration: none;
+    border: 1px solid var(--line);
+    background: var(--bg-soft);
+    color: var(--text);
+    transition: border-color .18s ease, background .18s ease, transform .18s ease;
+  }
+  .btn:hover { border-color: #3a4046; background: #16191c; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary {
+    background: linear-gradient(180deg, #1f7fe0, #1a6cc0);
+    border-color: #2b86e6;
+    color: #fff;
+  }
+  .btn-primary:hover { background: linear-gradient(180deg, #2a8bf0, #1e77cf); border-color: #4ea3ff; }
+  .btn svg { flex: 0 0 auto; }
+
+  /* ── chapters ── */
+  section { margin-top: clamp(30px, 5vw, 48px); }
+  h2 {
+    margin: 0 0 4px;
+    font-size: 13px; font-weight: 700;
+    letter-spacing: .1em; text-transform: uppercase;
+    color: var(--dim);
+  }
+  .section-note {
+    margin: 0 0 14px;
+    font-size: 13px;
+    color: var(--dim);
+  }
+  .chapters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+    gap: 8px;
+  }
+  .chapter {
+    display: flex; align-items: baseline; gap: 10px;
+    width: 100%;
+    padding: 13px 14px;
+    text-align: left;
+    font: inherit;
+    color: var(--text);
+    background: var(--bg-soft);
+    border: 1px solid var(--line-soft);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: border-color .18s ease, background .18s ease, color .18s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .chapter:hover { border-color: #333a40; background: #14171a; }
+  .chapter:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .chapter .t {
+    font-variant-numeric: tabular-nums;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent);
+    flex: 0 0 auto;
+    min-width: 38px;
+  }
+  .chapter .label {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .chapter .label small {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 400;
+    color: var(--dim);
+    margin-top: 1px;
+  }
+  .chapter[aria-current="true"] {
+    border-color: rgba(78,163,255,.55);
+    background: var(--accent-soft);
+  }
+  .chapter[aria-current="true"] .label small { color: var(--muted); }
+
+  /* ── meta / footer ── */
+  .meta {
+    display: grid;
+    gap: 1px;
+    background: var(--line-soft);
+    border: 1px solid var(--line-soft);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .meta div {
+    display: flex; flex-wrap: wrap; gap: 6px 14px;
+    padding: 13px 16px;
+    background: var(--bg-soft);
+    font-size: 13.5px;
+  }
+  .meta .k { color: var(--dim); flex: 0 0 96px; }
+  .meta .v { color: var(--muted); flex: 1 1 220px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line-soft);
+    color: var(--dim);
+    font-size: 12.5px;
+    line-height: 1.8;
+  }
+  footer p { margin: 0; }
+  @media (max-width: 520px) {
+    .chapters { grid-template-columns: 1fr; }
+    .meta .k { flex-basis: 100%; }
+    .actions .btn { flex: 1 1 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">Motion Graphic · 1080p</div>
+    <h1>AI 안경과 시험의 종말</h1>
+    <p class="subtitle">단속할수록 드러나는 제도의 수명</p>
+    <div class="badges">
+      <span class="badge"><b>1920 × 1080</b></span>
+      <span class="badge"><b>10:00</b> · 600초</span>
+      <span class="badge">24 fps · H.264</span>
+      <span class="badge">7개 구획 · 63장</span>
+    </div>
+  </header>
+
+  <div class="player-frame">
+    <video id="player" controls playsinline preload="metadata" poster="assets/scene_glasses.png" style="width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;">
+      <source src="AI%EC%95%88%EA%B2%BD%EA%B3%BC_%EC%8B%9C%ED%97%98%EC%9D%98_%EC%A2%85%EB%A7%90_1080p.mp4" type="video/mp4">
+      브라우저가 영상을 재생할 수 없습니다.
+      <a href="AI%EC%95%88%EA%B2%BD%EA%B3%BC_%EC%8B%9C%ED%97%98%EC%9D%98_%EC%A2%85%EB%A7%90_1080p.mp4">MP4 파일 내려받기</a>
+    </video>
+  </div>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="AI%EC%95%88%EA%B2%BD%EA%B3%BC_%EC%8B%9C%ED%97%98%EC%9D%98_%EC%A2%85%EB%A7%90_1080p.mp4" download>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      원본 MP4 내려받기 <span style="color:rgba(255,255,255,.7);font-weight:500">17.2 MB</span>
+    </a>
+    <a class="btn" href="https://github.com/laguna821/Hallym_Media_Day/tree/main/ai-glasses-end-of-exams" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-1.94c-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+      GitHub 소스 폴더
+    </a>
+  </div>
+
+  <section aria-labelledby="chapters-title">
+    <h2 id="chapters-title">7개 구획</h2>
+    <p class="section-note">구획을 누르면 그 지점부터 바로 재생됩니다.</p>
+    <div class="chapters" id="chapters">
+      <button class="chapter" type="button" data-start="0"><span class="t">0:00</span><span class="label">훅과 제목<small>160문항 중 1개 오답 · 안경다리 끝의 렌즈</small></span></button>
+      <button class="chapter" type="button" data-start="62"><span class="t">1:02</span><span class="label">단속의 역설<small>361개 시험실 · 적발 0건</small></span></button>
+      <button class="chapter" type="button" data-start="141"><span class="t">2:21</span><span class="label">세계의 기술 전쟁<small>수능 1,312개 시험장 · Ofqual 44.3%</small></span></button>
+      <button class="chapter" type="button" data-start="220"><span class="t">3:40</span><span class="label">둘째 꺾임과 개념<small>닫힌 방의 전제 붕괴 · 폐쇄형 시험의 수명</small></span></button>
+      <button class="chapter" type="button" data-start="322"><span class="t">5:22</span><span class="label">역사의 거울<small>수나라 과거제 · 20세기 표준화 시험</small></span></button>
+      <button class="chapter" type="button" data-start="431"><span class="t">7:11</span><span class="label">창시자의 일침<small>리트 만점자 비극 · 박도순 인터뷰</small></span></button>
+      <button class="chapter" type="button" data-start="529"><span class="t">8:49</span><span class="label">결말과 여운<small>마지막 질문</small></span></button>
+    </div>
+  </section>
+
+  <section aria-label="영상 정보">
+    <div class="meta">
+      <div><span class="k">파일</span><span class="v">AI안경과_시험의_종말_1080p.mp4 · 17,988,943 바이트</span></div>
+      <div><span class="k">영상</span><span class="v">1920×1080 (16:9) · 24 fps · H.264 High, yuv420p, CRF 24</span></div>
+      <div><span class="k">음성</span><span class="v">AAC-LC 160 kbps · 44.1 kHz 스테레오</span></div>
+      <div><span class="k">원문</span><span class="v"><a href="https://github.com/laguna821/Hallym_Media_Day/blob/main/ai-glasses-end-of-exams/2026-11-23-AI%EC%95%88%EA%B2%BD%EA%B3%BC-%EC%8B%9C%ED%97%98%EC%9D%98-%EC%A2%85%EB%A7%90.md" target="_blank" rel="noopener">기획 원문·구획 구성·63장 카드 대본</a></span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong style="color:var(--muted)">음악</strong> — Music by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License.
+      <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> ·
+      <a href="https://incompetech.com/music/royalty-free/" target="_blank" rel="noopener">incompetech.com</a></p>
+    <p>Crypto · Distant Tension · On the Passing of Time — Kevin MacLeod (Incompetech), CC BY 4.0</p>
+    <p style="margin-top:8px">배경 이미지는 이미지 생성 모델로 만든 가상 장면(스탠드인)이며, 실제 시험장·인물 사진이 아닙니다.</p>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  var video = document.getElementById('player');
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+  var starts = buttons.map(function (b) { return Number(b.dataset.start); });
+
+  function seekTo(seconds) {
+    var play = function () {
+      var p = video.play();
+      if (p && typeof p.catch === 'function') { p.catch(function () {}); }
+    };
+    if (video.readyState >= 1) {
+      video.currentTime = seconds;
+      play();
+    } else {
+      video.addEventListener('loadedmetadata', function onMeta() {
+        video.removeEventListener('loadedmetadata', onMeta);
+        video.currentTime = seconds;
+        play();
+      });
+      video.load();
+    }
+    if (window.matchMedia('(max-width: 720px)').matches) {
+      video.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  buttons.forEach(function (btn, i) {
+    btn.addEventListener('click', function () {
+      seekTo(starts[i]);
+      buttons.forEach(function (b) { b.setAttribute('aria-current', 'false'); });
+      btn.setAttribute('aria-current', 'true');
+    });
+  });
+
+  function syncChapter() {
+    var t = video.currentTime, current = -1;
+    for (var i = 0; i < starts.length; i++) {
+      if (t + 0.4 >= starts[i]) { current = i; }
+    }
+    buttons.forEach(function (b, i) {
+      b.setAttribute('aria-current', i === current ? 'true' : 'false');
+    });
+  }
+  video.addEventListener('timeupdate', syncChapter);
+
+  // 화면에 보이는 동안에만 영상 정지 상태 유지(모바일 데이터 절약은 브라우저 기본 동작에 맡김)
+  document.addEventListener('keydown', function (e) {
+    if (e.target !== document.body && e.target.tagName !== 'VIDEO') { return; }
+    if (e.key === 'ArrowRight' && e.shiftKey) { seekTo(Math.min(video.duration || 600, video.currentTime + 10)); }
+    if (e.key === 'ArrowLeft' && e.shiftKey) { seekTo(Math.max(0, video.currentTime - 10)); }
+  });
+})();
+</script>
+</body>
+</html>

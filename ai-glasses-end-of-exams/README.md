@@ -1,5 +1,9 @@
 # AI 안경과 시험의 종말
 
+[![▶ 영상 바로 재생하기 (1080p · 10:00)](assets/scene_glasses.png)](https://laguna821.github.io/Hallym_Media_Day/ai-glasses-end-of-exams/)
+
+▶ **[영상 바로 재생하기 — 1080p · 10:00](https://laguna821.github.io/Hallym_Media_Day/ai-glasses-end-of-exams/)** · [MP4 직접 스트리밍/다운로드](https://laguna821.github.io/Hallym_Media_Day/ai-glasses-end-of-exams/AI%EC%95%88%EA%B2%BD%EA%B3%BC_%EC%8B%9C%ED%97%98%EC%9D%98_%EC%A2%85%EB%A7%90_1080p.mp4)
+
 > 단속할수록 드러나는 제도의 수명
 
 10분(600초) 모션그래픽 영상의 **1080p 완성본**과 그 제작 소스 일체.
@@ -30,6 +34,7 @@
 ```
 ai-glasses-end-of-exams/
 ├── AI안경과_시험의_종말_1080p.mp4     # 1080p 완성본 (1920×1080, 10:00, 17.2MB)
+├── index.html                         # GitHub Pages 바로재생 플레이어 (챕터·다운로드)
 ├── README.md                          # 이 문서
 ├── 2026-11-23-AI안경과-시험의-종말.md  # 기획 원문·구획 구성·음원 출처·63장 카드 대본
 ├── 대본.json                          # 카드 단위 렌더 입력(대사·자막·도해·모션·사운드 지시)
